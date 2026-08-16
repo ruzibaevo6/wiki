@@ -1,0 +1,15 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace-visual.json
+.smart-connections/
+.obsidian-git-data
+.trash/
+.DS_Store
+node_modules/
+.superpowers/
+docs/superpowers/
+wiki/hot.md
+.claude/**
+!.claude/settings.json
+.idea
+CLAUDE.local.md
